@@ -1,12 +1,47 @@
-# React + Vite
+# ⚛️ React Card — PROA
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Primeiro projeto desenvolvido com React.js, criado durante o programa PROA. Componente de card interativo construído com React + Vite, explorando a componentização e o conceito de props.
 
-Currently, two official plugins are available:
+## ✨ Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Componente de card reutilizável
+- Estrutura de componentes React
+- Estilização com CSS modular
 
-## Expanding the ESLint configuration
+## 🛠️ Tecnologias Utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- Vite
+- CSS3
+- JavaScript (ES6+)
+
+## ▶️ Como Rodar
+
+```bash
+# Clone o repositório
+git clone https://github.com/eder64ghjhj/react-card-proa.git
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
+npm run dev
+```
+
+## 📁 Estrutura do Projeto
+
+```
+react-card-proa/
+├── src/
+│   ├── App.jsx
+│   ├── Card.jsx
+│   ├── App.css
+│   └── index.css
+├── vite.config.js
+└── package.json
+```
+
+## 👨‍💻 Autor
+
+**Eder Daniel Vieira da Silva**  
+[LinkedIn](https://linkedin.com/in/eder-daniel44/) • [GitHub](https://github.com/eder64ghjhj)
